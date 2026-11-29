@@ -2,6 +2,33 @@
 
 Recent versions of Clockwork (1.8.x).
 
+## 1.8.34
+
+Every change below is for Retail and WoW Forever. **Quit WoW and start it again once after updating** (this version adds a new file).
+
+### ✨ Highlights - what's new
+
+**📌 Dummy anchor - attach other addons to a Clockwork group**
+- Design mode > a group's page > tick **Dummy anchor**. Clockwork puts an invisible frame called `ClockworkAnchor` on that group, so other addons (for example Framework unit frames) can anchor to it and sit next to your Clockwork layout.
+- One per layout. Groups with only buff / debuff icons, empty groups and the whole layout cannot hold it.
+- It keeps its place across /reload and login, also while the group is hidden (for example before you have a target).
+- In combat it follows the group when your shapeshift form or stealth changes its size (for example a Druid's Cat / Bear / caster layout). Other size changes catch up when combat ends.
+- Nothing ticked = no frame and no cost.
+
+**🐻 WoW Forever: Dire Bear Form counts as Bear Form**
+- Your Bear Form settings (show / hide rules, per-form spells and power) now also work in Dire Bear Form, and the designer shows one Bear row. Your existing settings are kept.
+
+### Fixes
+- **Missing-buff reminders hide in combat:** a "missing buff" icon now hides when you cast that buff in combat, instead of staying until combat ends.
+- **Trinkets after login and loading screens:** equipment and trinket-buff icons no longer show a question mark after you log in or zone in.
+- **Recharge timer for spells with charges:** an Ability icon of a spell with charges (for example Healing Stream Totem, Lava Burst) now shows the recharge swipe and timer, like the Charges icon. It only turns gray at 0 charges.
+- **Live bar settings apply at once:** changing Auto width, "Keep its place while hidden" or "In combat: Keep its width / Follow the row" while In combat is Live now updates your bars right away, without a /reload.
+- **Reload questions instead of chat lines:** switching In combat Live / Frozen, turning Masque skinning off and the Coolinator import now ask "Reload now?" with Yes / No. If Coolinator is turned off, the import offers "Enable and reload".
+- **Item stacks:** an icon holding several ranks of one item (for example potion ranks) shows a rank you still have and hides when every rank is at 0.
+- **Power bar tick marks:** a tick mark set to Percent stays between 1 and 100 (the box shows a % hint).
+
+Existing designs and settings are unchanged.
+
 ## 1.8.33.1
 
 Every fix below is for Retail and WoW Forever. A `/reload` is enough after updating (if you are updating from before 1.8.33, quit WoW and start it again once for 1.8.33's new glow files).
