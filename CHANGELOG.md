@@ -1,6 +1,22 @@
 # Changelog
 
-Recent versions of Clockwork (1.8.x).
+Recent versions of Clockwork.
+
+## 1.9.0
+
+**Fixed**
+- Cast bars with Auto width no longer come up at the wrong length in a fight. Open Design Mode once on
+  your layout: the cast bar then remembers the width of its group as its own Width, so it is the same
+  before the pull, during the fight and after. Other bars keep the length you gave them.
+- Buff stack numbers that the game still shares in combat show again (for example Maelstrom Weapon on
+  pips, aura bars and aura icons). On aura bars and aura icons, stacks show from 2, like Blizzard's own
+  buffs.
+
+**Other**
+- Clockwork no longer tells you to add spells to the Cooldown Manager: the in-combat chat tip and the
+  note in the element window are gone.
+
+/reload is enough.
 
 ## 1.8.34
 
