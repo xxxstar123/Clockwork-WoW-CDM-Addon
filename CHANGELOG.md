@@ -2,6 +2,15 @@
 
 Recent versions of Clockwork.
 
+## 2.0.0
+
+**Quit WoW and start it again once after updating** (this version adds and removes files; /reload is not enough).
+
+- One new layout engine replaces the two old collapse engines: layouts collapse the same way in and out of combat.
+- Auras now close gaps cleanly in combat too: rows and columns follow your buffs with no holes.
+- Side bars keep their own saved length instead of stretching to the column next to them.
+- Removed the layout import from other addons - it caused problems with layouts.
+
 ## 1.9.0
 
 **Fixed**
