@@ -2,6 +2,10 @@
 
 Recent versions of Clockwork.
 
+## 2.1.0
+
+- Glows on icons are now the right size (they were drawn about 10% too small on square icons).
+
 ## 2.0.0
 
 **Quit WoW and start it again once after updating** (this version adds and removes files; /reload is not enough).
