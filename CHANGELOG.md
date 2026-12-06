@@ -2,6 +2,17 @@
 
 Recent versions of Clockwork.
 
+## 2.2.0
+
+Design Mode look:
+
+- The selected and hovered outline now matches Blizzard's Edit Mode blue.
+- The role icon buttons are round again, and the buttons in the control strip are evenly spaced.
+- The move handle no longer overlaps the outline of the element it belongs to.
+- A free group's "+" button no longer sits on top of the parent group's side "+".
+
+/reload is enough.
+
 ## 2.1.0
 
 - Glows on icons are now the right size (they were drawn about 10% too small on square icons).
