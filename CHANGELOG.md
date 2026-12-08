@@ -2,6 +2,20 @@
 
 Recent versions of Clockwork.
 
+## 2.3.0
+
+Highlights:
+
+- Element windows now show in the title which element you are editing, for example "Cast Bar: You" or "Swing Timer: Main Hand".
+- The "+" button picks the new element and opens its window right away.
+
+Fixes:
+
+- In the element window a typed number is saved when you press Enter. The arrows, the mouse wheel and the slider work as before, and a box you are typing in is no longer overwritten.
+- Changing spec keeps the window on the right element, or closes it if that element is gone.
+
+Existing designs and settings are unchanged. /reload is enough.
+
 ## 2.2.0
 
 Design Mode look:
