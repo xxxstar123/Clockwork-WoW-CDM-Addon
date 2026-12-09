@@ -2,6 +2,19 @@
 
 Recent versions of Clockwork.
 
+## 2.4.0
+
+Fixes:
+
+- The element window now closes when you leave design mode (Done, Escape, or entering combat).
+- The window follows a spec change and stays on the right element. After an undo or an import it re-opens on the live element instead of an old copy.
+- Number boxes: only Enter saves what you type. Clicking away or pressing Escape drops it. The arrows, the mouse wheel and the slider thumb end typing first, the way Blizzard's spinners do.
+- A box you are typing in is never overwritten by something happening behind it.
+- Window titles capitalise after a dash too, for example "Off-Hand". A spell the game has not cached yet shows "Spell <id>" instead of just "Spell".
+- Adding an element with "+" and picking its spell now selects that element and opens its window.
+
+Existing designs and settings are unchanged. /reload is enough.
+
 ## 2.3.0
 
 Highlights:
