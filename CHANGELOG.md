@@ -2,6 +2,14 @@
 
 Recent versions of Clockwork.
 
+## 2.5.0
+
+Fixes:
+
+- Design mode: if you typed a new Spell ID into an icon and then clicked a different element without pressing Enter, the window could jump back to the icon you left. It now stays on the element you clicked, and the Spell ID you typed is still saved.
+
+Existing designs and settings are unchanged. /reload is enough.
+
 ## 2.4.0
 
 Fixes:
