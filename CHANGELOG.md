@@ -2,6 +2,14 @@
 
 Recent versions of Clockwork.
 
+## 2.6.0
+
+Highlights:
+
+- Scale is now a percent: group, bar and icon Scale show and take 50 % to 200 % in steps of 5, with the exact value in the box (for example 92 %). You can type an exact number, and the arrows stop at the nearest end.
+
+Existing designs and settings are unchanged. /reload is enough.
+
 ## 2.5.0
 
 Fixes:
