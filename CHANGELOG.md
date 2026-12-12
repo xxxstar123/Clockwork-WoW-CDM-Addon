@@ -2,6 +2,18 @@
 
 Recent versions of Clockwork.
 
+## 2.7.0
+
+Highlights:
+
+- Aura icons now get a coloured border that shows the debuff type — Magic, Curse, Disease, Poison — using the game's own colours. It applies to debuffs on you and to your debuffs on your target, and it works both in and out of combat. Always on, nothing to set up.
+
+Fixes:
+
+- The coloured border now follows the rounded corners of the icon instead of showing square edges, also on rows that wrap to a second line and on icons that are not auras.
+
+Existing designs and settings are unchanged. /reload is enough.
+
 ## 2.6.0
 
 Highlights:
