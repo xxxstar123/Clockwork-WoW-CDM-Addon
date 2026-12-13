@@ -2,6 +2,19 @@
 
 Recent versions of Clockwork.
 
+## 2.8.0
+
+Highlights:
+
+- Pick how a cooldown sweeps, per icon: the classic round sweep or a bar that drains from the bottom. Rounded icon corners stay clean while the sweep runs.
+
+Fixes:
+
+- Icons you detach from a preset now stay detached after a reload or when you change their item or slot.
+- Fixed Lua errors in groups showing Blizzard aura buttons on retail.
+
+Existing designs and settings are unchanged.
+
 ## 2.7.0
 
 Highlights:
