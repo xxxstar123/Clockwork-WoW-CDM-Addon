@@ -2,6 +2,16 @@
 
 Recent versions of Clockwork.
 
+## 2.9.0
+
+Fixes:
+
+- Icon and bar borders no longer look one line thicker on one side; they sit the same at nearly every screen size and interface scale.
+- Side rows that nothing sizes are no longer laid out twice each pass.
+- Text that already shows is not written again.
+
+Existing designs and settings are unchanged. /reload is enough.
+
 ## 2.8.0
 
 Highlights:
