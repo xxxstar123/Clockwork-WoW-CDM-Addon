@@ -2,6 +2,22 @@
 
 Recent versions of Clockwork.
 
+## 3.0.0
+
+Highlights:
+
+- A colour per pip: stacks, power pips and the combo strip can carry a colour for each slot; leave one unset and it keeps the bar's colour.
+- Minimap button to open the designer.
+- Power bar ticks can repeat at every multiple of a spell's cost, with the tick showing either a value or a spell.
+- Thresholds on power bars keep their colour in a fight.
+
+Fixes:
+
+- The Center rows are greyed out when the group is already centred that way.
+- Power cards in the designer get their full width.
+
+Existing designs and settings are unchanged. /reload is enough.
+
 ## 2.9.0
 
 Fixes:
