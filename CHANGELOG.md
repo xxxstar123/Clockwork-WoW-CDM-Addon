@@ -2,6 +2,16 @@
 
 Recent versions of Clockwork.
 
+## 3.1.0 – Power elements follow Scale
+
+Highlights:
+
+- Scale works on power elements: the bar, the combo strip, the pip spacing and the texts all follow it, with a Scale row in the designer.
+
+Your existing power elements keep the size they have now.
+
+/reload is enough.
+
 ## 3.0.0
 
 Highlights:
