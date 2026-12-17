@@ -2,6 +2,16 @@
 
 Recent versions of Clockwork.
 
+## 3.2.0 – Auto size bars match what you see
+
+**Fixed**
+- In design mode an Auto size bar now fits the row as it is drawn there, so what you set up is what you play with.
+- A group hanging off another no longer leaves a ragged end on side bars.
+- Scale reads as a whole percent on icons; other elements still keep the exact number you type.
+- The cast bar's latency zone stays inside the bar art.
+
+/reload is enough.
+
 ## 3.1.0 – Power elements follow Scale
 
 Highlights:
