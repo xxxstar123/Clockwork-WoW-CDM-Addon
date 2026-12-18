@@ -2,6 +2,17 @@
 
 Recent versions of Clockwork.
 
+## 3.3.0 – Tidier edges and readouts
+
+**Fixed**
+- The cast bar spark is always a crisp two pixels wide.
+- Scale readouts show whole percents where the step allows it.
+
+**Other**
+- A pile of unused internals removed; nothing you see changes.
+
+Existing designs and settings are unchanged. /reload is enough.
+
 ## 3.2.0 – Auto size bars match what you see
 
 **Fixed**
