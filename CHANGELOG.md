@@ -2,6 +2,13 @@
 
 Recent versions of Clockwork.
 
+## 3.4.0 – The one pixel gap
+
+**Fixed**
+- A group anchored to another no longer sits one pixel out: the gap now lands on an even pixel, in rows and in columns alike.
+
+/reload is enough.
+
 ## 3.3.0 – Tidier edges and readouts
 
 **Fixed**
