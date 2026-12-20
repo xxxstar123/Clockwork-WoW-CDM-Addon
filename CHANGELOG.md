@@ -2,6 +2,18 @@
 
 Recent versions of Clockwork.
 
+## 3.6.2 – Auto size is per bar
+
+**Fixed**
+- **Auto size is a setting of the bar, not of the preset:** turning it off on one bar no longer changes its neighbours, and a bar with it off sizes only itself.
+- The cast bar keeps the Length you typed; the fitted length is kept apart from it.
+- A stale fitted length can be cleared and never leaks into a preset.
+- Bars that were shown but never counted as running are handled.
+
+Includes the frozen-bar fix: a bar's fill and ticks no longer stop while the timer runs.
+
+/reload is enough.
+
 ## 3.4.0 – The one pixel gap
 
 **Fixed**
