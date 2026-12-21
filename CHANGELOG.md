@@ -1,5 +1,23 @@
 # Changelog
 
+## 3.7.0 – Lengths that stay put
+
+**Fixed**
+- An Auto size bar keeps the Length you typed, a hidden bar holds its own, and a row of bars shares the longest one.
+- An idle cast bar with "Keep its place while hidden" off no longer swings its column wider and back on every cast.
+- In design mode, aura items count toward a group's size, so an Auto size bar previews the block around it. Play is unchanged.
+
+**Changed**
+- The Length box is never greyed out now. With Auto size on it used to lock when the bar was fitted to its group, which left some bars with no dial at all. A Length you type always counts: the bar takes the larger of its group's length and your own.
+
+**Please check**
+- Lengths you never typed no longer stretch a group. If a bar looked wider than you set it (a power bar jumping to 240 after Detach, Create or deleting its preset), it now stays at the size you chose. Designs you imported from an older version are left exactly as they were.
+
+**Other**
+- Cheaper in a fight: fewer full settle passes, and bars follow your own auras again after a target swap.
+
+/reload is enough.
+
 Recent versions of Clockwork.
 
 ## 3.6.2 – Auto size is per bar
