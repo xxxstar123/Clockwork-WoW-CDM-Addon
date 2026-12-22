@@ -1,5 +1,18 @@
 # Changelog
 
+## 3.8.0 – Threshold steps on a bar
+
+**New**
+- **Three threshold steps** on a bar with their own colours and tick lines, each line sitting at its step's limit. Over the top step the fill keeps that step's colour.
+- A threshold list shorter than three rows shows and paints the missing steps.
+
+**Fixed**
+- Charge counts: a charge event only re-reads spells that actually have a count, so counts stop flickering.
+
+Profiles you exported before this version pick the steps up on import.
+
+/reload is enough.
+
 ## 3.7.0 – Lengths that stay put
 
 **Fixed**
