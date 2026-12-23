@@ -1,5 +1,20 @@
 # Changelog
 
+## 3.9.0 – Keybinds that follow your modifiers
+
+**New**
+- **Keybind text follows modifier macros:** an icon shows the key that casts its spell right now. Hold Shift, Ctrl or Alt and the text changes at once; let go and it changes back. Works for macros with [mod:...], and for items and equipment slots too.
+- **Cast bar pushback:** when a hit delays your cast by 0.5 s or more, the cast bar's time shows it, e.g. `1.4 +0.8`.
+
+**Fixed**
+- "Fade everything while mounted" no longer keeps everything faded once you are in combat, and now fades and comes back the moment you mount or dismount.
+- Cast bar text: the timer of a previous cast could keep overwriting the current one.
+
+**Other**
+- Lighter in combat with long sequence macros: their text is read once, not on every keybind update.
+
+/reload is enough.
+
 ## 3.8.0 – Threshold steps on a bar
 
 **New**
