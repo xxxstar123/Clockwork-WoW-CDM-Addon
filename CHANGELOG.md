@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.0.0
+
+- New Widgets/Misc tool
+- Two fixes
+- CPU/code cleanup pass (no player-visible change)
+- /reload is enough
+
 ## 3.9.0 – Keybinds that follow your modifiers
 
 **New**
