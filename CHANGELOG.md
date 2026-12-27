@@ -1,5 +1,19 @@
 # Changelog
 
+## 4.2.0 – Smoother pulls and form changes
+
+- Starting a fight is smoother: the cosmetic half of the first pass is painted one pass later, so the pull itself stays light.
+- Item icons skip a repaint when their own cooldown did not move.
+- A form change re-reads only what the form can move and lays out only the groups that moved.
+- /reload is enough
+
+## 4.1.0 – A target change costs less
+
+- Changing target now re-reads only what actually reads the target and moves only the groups that moved, instead of redoing the whole screen.
+- A new target drops range answers for spells it no longer tracks.
+- Learning a spell, changing stance or swapping an overridden spell no longer force a full redraw.
+- /reload is enough
+
 ## 4.0.0
 
 - New Widgets/Misc tool
