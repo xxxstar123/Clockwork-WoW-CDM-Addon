@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.3.0 – Ping a spell straight from its icon
+
+- New: hover an icon and press your ping key to ping that spell or item to your group. Tooltips must be on.
+- Fixed: the "When none left" look now shows up while a shared item cooldown is running, so a potion you have run out of finally looks empty.
+- Form swaps are smoother and cheaper: shapeshifting through no form now paints once instead of twice. Dropping back to no form shows its icons a quarter second later.
+- /reload is enough
+
 ## 4.2.0 – Smoother pulls and form changes
 
 - Starting a fight is smoother: the cosmetic half of the first pass is painted one pass later, so the pull itself stays light.
