@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.4.0 – Buffs from talents you didn't take
+
+- Fixed: aura icons and bars now show a buff whenever it is on you, even when it comes from a talent you did not take (for example Ascendance from Deeply Rooted Elements, Tree of Life from Reforestation, Avenging Wrath from Radiant Glory). They look, sound and collapse like any other aura.
+- Fixed (Retail): after a /reload inside a dungeon or Mythic+ key, aura icons and bars no longer leave an empty gap in their row for the rest of the key.
+- Lighter in combat: totem changes, buff changes and key presses do less work, and the layout no longer re-checks itself twice when nothing moved.
+- /reload is enough
+
 ## 4.3.0 – Ping a spell straight from its icon
 
 - New: hover an icon and press your ping key to ping that spell or item to your group. Tooltips must be on.
