@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.5.0 – Stacks as a bar, and a quieter combat edge
+
+- New: **Stacks (Bar)** - one bar filled by the stacks of a buff or debuff, out of their maximum, instead of one pip per stack. The maximum is the spell's own stack cap; your own "Max stacks" wins when you set it, and 0 hands the bar back to the spell's own cap.
+- Fixed: an addon error during an update could leave part of your design, or all of it, no longer refreshing until something else woke it.
+- The old "Stacks" element is now called **Stacks (Pips)**. Only its name changed - your saved layouts and settings are untouched.
+- Lighter in combat: aura ticks that only refresh auras you already have no longer re-run the layout, and the start and end of a fight are spread over a few frames instead of one heavy frame.
+- /reload is enough
+
 ## 4.4.0 – Buffs from talents you didn't take
 
 - Fixed: aura icons and bars now show a buff whenever it is on you, even when it comes from a talent you did not take (for example Ascendance from Deeply Rooted Elements, Tree of Life from Reforestation, Avenging Wrath from Radiant Glory). They look, sound and collapse like any other aura.
