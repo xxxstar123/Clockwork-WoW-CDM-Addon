@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.6.0 – The GCD swipe stays, and quieter form swaps
+
+- Fixed: the global cooldown swipe no longer stops showing after the first pause between casts.
+- Lighter when you change form and on loading screens.
+- /reload is enough
+
 ## 4.5.0 – Stacks as a bar, and a quieter combat edge
 
 - New: **Stacks (Bar)** - one bar filled by the stacks of a buff or debuff, out of their maximum, instead of one pip per stack. The maximum is the spell's own stack cap; your own "Max stacks" wins when you set it, and 0 hands the bar back to the spell's own cap.
