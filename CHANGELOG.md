@@ -1,5 +1,17 @@
 # Changelog
 
+## 4.7.0 – A buff picker that lists buffs
+
+- Fixed: The buff picker lists only buffs, and the spell picker only spells.
+- Fixed: A buff is no longer hidden behind a spell with the same name.
+- Fixed: Stacks (Bar) no longer sits full: it fills to the spell's own stack cap, and the fill eases up smoothly.
+- Fixed: WoW Forever: groups no longer jump when you change form.
+- Other: A buff nothing knows yet is no longer listed from your spellbook - add it with Add ID; Clockwork remembers it once it lands on you.
+- Other: Two buffs with the same name share one row (the other one: Add ID).
+- Other: "Max stacks" is gone from Stacks (Bar); the spell's own cap is used.
+- Other: Lighter when you change form.
+- /reload is enough
+
 ## 4.6.0 – The GCD swipe stays, and quieter form swaps
 
 - Fixed: the global cooldown swipe no longer stops showing after the first pause between casts.
